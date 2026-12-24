@@ -14,6 +14,32 @@ Anyone who wants a desktop robot often runs into the mechanical side: servos, ge
 
 The guide includes the STL files, a ZIP package, a 3D assembly, checks, and slicing instructions for the A1. Start with the cradle. The files are for study and have not yet been physically validated; there is no G-code or validated 3MF profile.
 
+## How much it costs
+
+The guide and the 3D files are free, and there is no usage fee. You pay for the Waveshare module, the filament, and two screws with nuts, and you need access to a 3D printer. Check the price on the official website or at the store before buying.
+
+- **📦 What you use:** Bambu Studio, on your computer, prepares the two parts for the 3D printer. The guide also shows the assembly in 3D in the browser.
+
+## What’s in the kit
+
+This kit helps you test and adapt a 3D-printed desktop stand, with no motors, that holds the whole display module as a robot head. Here’s what you get:
+
+**The main parts**
+
+- **[Module cradle](estudo/berco-ESTUDO.stl)**: holds the module from below, from the sides, and from behind; it is the first part to print, to test the fit.
+- **[Base with column](estudo/base-ESTUDO.stl)**: supports the robot on the desk and takes the cradle with two screws; it carries the INEMA mark in raised lettering.
+- **[3D assembly](estudo/montagem-ESTUDO.glb)**: shows the base, cradle, and module already in place; the module appears as a simple block.
+- **[Program that generates the stand](cad/gerar.py)**: draws the two parts, checks the measurements on the computer, and saves the files; it needs Python and 3D libraries.
+
+**What comes with it**
+
+- **[Design sheet](estudo/prancha-ESTUDO.png)**: shows the assembly from the front, from the side, and in perspective, with the main measurements.
+- **[Verification report](estudo/verificacao.json)**: lists measurements, clearances, and fit tests done on the computer, and flags what still needs to be checked by hand.
+- **[Physical design sheet (in Portuguese)](PROJETO-FISICO.md)**: explains the assembly, the measurements, the limits of the design, and the order of the next tests.
+- **[Board selection sheet (in Portuguese)](DEFINICAO.md)**: compares the board types and the four versions of the module, with or without touch and battery.
+- **[Measurement and source references](referencias)**: gathers the official drawing with measurements, photos of the module, and parts from an earlier robot, for reference only.
+- **[Image programs](scripts)**: separate the assembled parts and create realistic images of the stand; they need Python and Blender, a 3D program.
+
 ## The process, start to finish
 
 Who does what: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`.

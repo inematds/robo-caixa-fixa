@@ -101,7 +101,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/en/" rel="canonical"/>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/" hreflang="pt-BR" rel="alternate"/>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/en/" hreflang="en" rel="alternate"/>
@@ -212,7 +212,8 @@
   <div><b>38.3</b><span>cm³ total part volume</span></div>
 </div>
 
-<section class="resumo" id="resumo"><div class="wrap"><h2>In short</h2><p>Anyone who wants a desktop robot often runs into the mechanical side: servos, gears, and wires. Robô caixa fixa is a 3D-printed stand that turns the Waveshare ESP32-S3 module with a 1.54-inch display into a fixed head on a base. The module stays whole, with its factory case and electronics. You need a 3D printer, Bambu Studio, filament, the module, and two screws with nuts. The design was checked on a computer, but has not been printed yet. The face on the display and the AI conversation do not exist yet: this guide covers the stand only.</p><figure class="foto fotobig"><img alt="Banner showing the project parts: complete module, test cradle, base with INEMA, two M3 screws, slicing on the A1, and 3D assembly" loading="lazy" src="../assets/banner-grade-en.jpg"/><figcaption><strong>AI-generated illustration:</strong> no parts have been printed yet. The exact shapes appear in the actual model images just below.</figcaption></figure></div></section>
+<section class="resumo" id="resumo"><div class="wrap"><p class="kicker chip">What this kit is for</p>
+  <h2>In short</h2><p>Anyone who wants a desktop robot often runs into the mechanical side: servos, gears, and wires. Robô caixa fixa is a 3D-printed stand that turns the Waveshare ESP32-S3 module with a 1.54-inch display into a fixed head on a base. The module stays whole, with its factory case and electronics. You need a 3D printer, Bambu Studio, filament, the module, and two screws with nuts. The design was checked on a computer, but has not been printed yet. The face on the display and the AI conversation do not exist yet: this guide covers the stand only.</p><figure class="foto fotobig"><img alt="Banner showing the project parts: complete module, test cradle, base with INEMA, two M3 screws, slicing on the A1, and 3D assembly" loading="lazy" src="../assets/banner-grade-en.jpg"/><figcaption><strong>AI-generated illustration:</strong> no parts have been printed yet. The exact shapes appear in the actual model images just below.</figcaption></figure></div></section>
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 <style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Understand the project<span class="gv-n">1</span><span class="gv-o">(in Portuguese)</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="BEY94Ag9BWk" aria-label="Watch: Robô caixa fixa: comece seu robô pelo encaixe, sem motores"><img src="https://i.ytimg.com/vi/BEY94Ag9BWk/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Robô caixa fixa: comece seu robô pelo encaixe, sem motores</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
@@ -307,6 +308,45 @@
 </div>
 <figure class="foto"><img alt="Both parts in their printing orientation on a 256 mm bed: base lying flat with the column upward, and cradle resting on its back" loading="lazy" src="../assets/r-mesa.jpg"/><figcaption>How the STL files sit on the A1's 256 mm bed: the base rests on the bed and the cradle rests on its back. Do not rotate the parts.</figcaption></figure>
 <p class="mut" style="font-size:.9rem">The volume above is for solid parts; with 25% infill, filament use is lower, and Bambu Studio shows the actual amount when you slice. The ZIP does not include G-code or a validated 3MF profile; the instructions inside it are in Portuguese. <a href="../downloads/verificacao.json">View the verification report (JSON)</a>.</p></div></section>
+
+<!-- SEM-IA: São arquivos 3D para fatiar e imprimir. Nenhuma etapa de quem monta usa IA ou API. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker chip">How much it costs</p>
+<h2>What’s free and what you need to have</h2>
+<p class="sub">The guide and the 3D files are free, and there is no usage fee. You pay for the Waveshare module, the filament, and two screws with nuts, and you need access to a 3D printer. Check the price on the official website or at the store before buying.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 What you use</h3><p>Bambu Studio, on your computer, prepares the two parts for the 3D printer. The guide also shows the assembly in 3D in the browser.</p></div>
+</div>
+<p class="cu-n">The stand has not been printed yet: print just the cradle first and test the fit, so you don't waste filament.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker chip">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you test and adapt a 3D-printed desktop stand, with no motors, that holds the whole display module as a robot head. You get everything in the list below. The files are for study and have not been physically tested yet; printing requires a 3D printer, and changing the design requires Python.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main parts</h3>
+<ul class="lista sim">
+<li><div><strong>Module cradle</strong><span>holds the module from below, from the sides, and from behind; it is the first part to print, to test the fit.</span></div></li>
+<li><div><strong>Base with column</strong><span>supports the robot on the desk and takes the cradle with two screws; it carries the INEMA mark in raised lettering.</span></div></li>
+<li><div><strong>3D assembly</strong><span>shows the base, cradle, and module already in place; the module appears as a simple block.</span></div></li>
+<li><div><strong>Program that generates the stand</strong><span>draws the two parts, checks the measurements on the computer, and saves the files; it needs Python and 3D libraries.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Design sheet</strong><span>shows the assembly from the front, from the side, and in perspective, with the main measurements.</span></div></li>
+<li><div><strong>Verification report</strong><span>lists measurements, clearances, and fit tests done on the computer, and flags what still needs to be checked by hand.</span></div></li>
+<li><div><strong>Physical design sheet (in Portuguese)</strong><span>explains the assembly, the measurements, the limits of the design, and the order of the next tests.</span></div></li>
+<li><div><strong>Board selection sheet (in Portuguese)</strong><span>compares the board types and the four versions of the module, with or without touch and battery.</span></div></li>
+<li><div><strong>Measurement and source references</strong><span>gathers the official drawing with measurements, photos of the module, and parts from an earlier robot, for reference only.</span></div></li>
+<li><div><strong>Image programs</strong><span>separate the assembled parts and create realistic images of the stand; they need Python and Blender, a 3D program.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
 
 <section id="guia"><div class="wrap"><h2>Slice in Bambu Studio</h2><p class="sub">Slicing turns the model into layers and movements for the printer. You do this on your computer.</p>
 <div class="tabela" style="margin-bottom:28px"><table><thead><tr><th>Setting</th><th>Starting point (not yet tested)</th><th>Where to find it</th></tr></thead><tbody>

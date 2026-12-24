@@ -101,7 +101,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/" rel="canonical"/>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/" hreflang="pt-BR" rel="alternate"/>
 <link href="https://inematds.github.io/robo-caixa-fixa/guia/en/" hreflang="en" rel="alternate"/>
@@ -212,7 +212,8 @@
   <div><b>38,3</b><span>cm³ de volume das peças</span></div>
 </div>
 
-<section class="resumo" id="resumo"><div class="wrap"><h2>Em resumo</h2><p>Quem quer um robô de mesa costuma esbarrar na parte mecânica: servos, engrenagens e fios. O Robô caixa fixa é um suporte impresso em 3D que transforma o módulo Waveshare ESP32-S3 com tela de 1,54 polegadas numa cabeça fixa sobre uma base. O módulo fica inteiro, com carcaça e eletrônica de fábrica. Você precisa de uma impressora 3D, do Bambu Studio, de filamento, do módulo e de dois parafusos com porca. O desenho foi conferido no computador, mas ainda não foi impresso. O rosto na tela e a conversa por IA ainda não existem: este guia cobre só o suporte.</p><figure class="foto fotobig"><img alt="Banner com as peças do projeto: módulo inteiro, berço de teste, base com INEMA, dois parafusos M3, fatiar na A1 e montagem 3D" loading="lazy" src="assets/banner-grade.jpg"/><figcaption><strong>Ilustração gerada por IA:</strong> nenhuma peça foi impressa ainda. As formas exatas estão nas imagens do modelo real logo abaixo.</figcaption></figure></div></section>
+<section class="resumo" id="resumo"><div class="wrap"><p class="kicker chip">Para que serve este kit</p>
+  <h2>Em resumo</h2><p>Quem quer um robô de mesa costuma esbarrar na parte mecânica: servos, engrenagens e fios. O Robô caixa fixa é um suporte impresso em 3D que transforma o módulo Waveshare ESP32-S3 com tela de 1,54 polegadas numa cabeça fixa sobre uma base. O módulo fica inteiro, com carcaça e eletrônica de fábrica. Você precisa de uma impressora 3D, do Bambu Studio, de filamento, do módulo e de dois parafusos com porca. O desenho foi conferido no computador, mas ainda não foi impresso. O rosto na tela e a conversa por IA ainda não existem: este guia cobre só o suporte.</p><figure class="foto fotobig"><img alt="Banner com as peças do projeto: módulo inteiro, berço de teste, base com INEMA, dois parafusos M3, fatiar na A1 e montagem 3D" loading="lazy" src="assets/banner-grade.jpg"/><figcaption><strong>Ilustração gerada por IA:</strong> nenhuma peça foi impressa ainda. As formas exatas estão nas imagens do modelo real logo abaixo.</figcaption></figure></div></section>
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 <style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Entenda o projeto<span class="gv-n">1</span></h3><div class="gv-ex gv-1"><div class="gv-c"><button type="button" class="gv-v" data-id="BEY94Ag9BWk" aria-label="Assistir: Robô caixa fixa: comece seu robô pelo encaixe, sem motores"><img src="https://i.ytimg.com/vi/BEY94Ag9BWk/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Robô caixa fixa: comece seu robô pelo encaixe, sem motores</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
@@ -307,6 +308,45 @@
 </div>
 <figure class="foto"><img alt="As duas peças na orientação de impressão sobre uma mesa de 256 mm: base deitada com a coluna para cima e berço apoiado pelas costas" loading="lazy" src="assets/r-mesa.jpg"/><figcaption>Como os STL chegam na mesa de 256 mm da A1: a base apoiada no piso e o berço apoiado pelas costas. Não gire as peças.</figcaption></figure>
 <p class="mut" style="font-size:.9rem">O volume acima é o das peças cheias; com 25% de preenchimento o gasto de filamento é menor, e o Bambu Studio mostra o valor real ao fatiar. O ZIP não traz G-code nem perfil 3MF validado; as instruções dentro dele estão em português. <a href="downloads/verificacao.json">Ver o relatório da verificação (JSON)</a>.</p></div></section>
+
+<!-- SEM-IA: São arquivos 3D para fatiar e imprimir. Nenhuma etapa de quem monta usa IA ou API. -->
+<section id="quanto-custa"><style>#quanto-custa .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#quanto-custa .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#quanto-custa .cu-c h3{margin:0 0 8px;font-size:1.05rem}#quanto-custa .cu-c p{margin:0;color:var(--mut)}#quanto-custa .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#quanto-custa table{width:100%;min-width:0;border-collapse:collapse;margin:0}#quanto-custa th,#quanto-custa td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#quanto-custa tr:last-child td{border-bottom:0}#quanto-custa td:nth-child(n+3){color:var(--mut)}#quanto-custa .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#quanto-custa tr:first-child{display:none}#quanto-custa tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#quanto-custa tr:last-child{border-bottom:0}#quanto-custa td{display:block;padding:2px 0;border:0}#quanto-custa td:first-child{font-weight:700}#quanto-custa td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#quanto-custa code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker chip">Quanto custa</p>
+<h2>O que é grátis e o que você precisa ter</h2>
+<p class="sub">O guia e os arquivos 3D são gratuitos, e não há cobrança por uso. Você paga o módulo Waveshare, o filamento e dois parafusos com porca, e precisa ter acesso a uma impressora 3D. Confira o preço no site oficial ou na loja antes de comprar.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>📦 O que você usa</h3><p>O Bambu Studio, no seu computador, prepara as duas peças para a impressora 3D. O guia também mostra a montagem em 3D no navegador.</p></div>
+</div>
+<p class="cu-n">O suporte ainda não foi impresso: imprima primeiro só o berço e teste o encaixe, para não gastar filamento à toa.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker chip">O que vem no kit</p>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você testar e adaptar um suporte de mesa impresso em 3D, sem motores, que segura o módulo de tela inteiro como cabeça de robô. Para isso, você recebe tudo o que está na lista abaixo. Os arquivos são de estudo, ainda sem teste físico; imprimir pede impressora 3D, e mudar o desenho pede Python.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Berço do módulo</strong><span>segura o módulo por baixo, pelos lados e por trás; é a primeira peça a imprimir, para testar o encaixe.</span></div></li>
+<li><div><strong>Base com coluna</strong><span>apoia o robô na mesa e recebe o berço com dois parafusos; traz a marca INEMA em relevo.</span></div></li>
+<li><div><strong>Montagem em 3D</strong><span>mostra base, berço e módulo já no lugar; o módulo aparece como um bloco simples.</span></div></li>
+<li><div><strong>Programa que gera o suporte</strong><span>desenha as duas peças, confere as medidas no computador e grava os arquivos; precisa de Python e bibliotecas de 3D.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Prancha do desenho</strong><span>mostra o conjunto de frente, de lado e em perspectiva, com as medidas principais.</span></div></li>
+<li><div><strong>Relatório de conferência</strong><span>lista medidas, folgas e testes de encaixe feitos no computador, e avisa o que falta conferir na mão.</span></div></li>
+<li><div><strong>Ficha do projeto físico</strong><span>explica a montagem, as medidas, os limites do desenho e a ordem dos próximos testes.</span></div></li>
+<li><div><strong>Ficha de escolha da placa</strong><span>compara os tipos de placa e as quatro versões do módulo, com ou sem toque e bateria.</span></div></li>
+<li><div><strong>Referências de medida e origem</strong><span>reúne o desenho oficial com medidas, fotos do módulo e peças de um robô anterior, só para consulta.</span></div></li>
+<li><div><strong>Programas das imagens</strong><span>separam as peças montadas e criam imagens realistas do suporte; precisam de Python e do Blender, programa de 3D.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
 
 <section id="guia"><div class="wrap"><h2>Fatie no Bambu Studio</h2><p class="sub">Fatiar é transformar o modelo em camadas e movimentos para a impressora. Você faz isso no computador.</p>
 <div class="tabela" style="margin-bottom:28px"><table><thead><tr><th>Ajuste</th><th>Ponto de partida (ainda não testado)</th><th>Onde fica</th></tr></thead><tbody>

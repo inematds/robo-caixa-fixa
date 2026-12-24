@@ -14,6 +14,32 @@ Quienes quieren un robot de escritorio suelen encontrarse con la parte mecánica
 
 La guía incluye los STL, el paquete ZIP, el montaje 3D, las verificaciones y los pasos para laminar con la A1. Empieza por la cuna. Los archivos son prototipos de estudio y todavía no se han validado físicamente; no hay G-code ni un perfil 3MF validado.
 
+## Cuánto cuesta
+
+La guía y los archivos 3D son gratuitos, y no se cobra por el uso. Pagas el módulo Waveshare, el filamento y dos tornillos con tuercas, y necesitas tener acceso a una impresora 3D. Revisa el precio en el sitio oficial o en la tienda antes de comprar.
+
+- **📦 Lo que usas:** Bambu Studio, en tu computadora, prepara las dos piezas para la impresora 3D. La guía también muestra el montaje en 3D en el navegador.
+
+## Qué incluye el kit
+
+Este kit te ayuda a probar y adaptar un soporte de escritorio impreso en 3D, sin motores, que sostiene el módulo de pantalla completo como cabeza de robot. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Cuna del módulo](estudo/berco-ESTUDO.stl)**: sostiene el módulo por abajo, por los lados y por atrás; es la primera pieza que hay que imprimir, para probar el encaje.
+- **[Base con columna](estudo/base-ESTUDO.stl)**: apoya el robot en el escritorio y recibe la cuna con dos tornillos; lleva la marca INEMA en relieve.
+- **[Montaje en 3D](estudo/montagem-ESTUDO.glb)**: muestra la base, la cuna y el módulo ya en su lugar; el módulo aparece como un bloque simple.
+- **[Programa que genera el soporte](cad/gerar.py)**: dibuja las dos piezas, revisa las medidas en la computadora y guarda los archivos; necesita Python y bibliotecas de 3D.
+
+**Lo que viene incluido**
+
+- **[Lámina del diseño](estudo/prancha-ESTUDO.png)**: muestra el conjunto de frente, de lado y en perspectiva, con las medidas principales.
+- **[Informe de revisión](estudo/verificacao.json)**: enumera medidas, holguras y pruebas de encaje hechas en la computadora, y avisa lo que falta revisar a mano.
+- **[Ficha del proyecto físico (en portugués)](PROJETO-FISICO.md)**: explica el montaje, las medidas, los límites del diseño y el orden de las próximas pruebas.
+- **[Ficha de elección de la placa (en portugués)](DEFINICAO.md)**: compara los tipos de placa y las cuatro versiones del módulo, con o sin pantalla táctil y batería.
+- **[Referencias de medida y origen](referencias)**: reúne el dibujo oficial con medidas, fotos del módulo y piezas de un robot anterior, solo para consulta.
+- **[Programas de las imágenes](scripts)**: separan las piezas montadas y crean imágenes realistas del soporte; necesitan Python y Blender, un programa de 3D.
+
 ## El proceso, de principio a fin
 
 Quién hace qué: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p`.
